@@ -1,0 +1,64 @@
+{
+  "checked": "December 27, 2026",
+  "sources": {
+    "fix": ["Google: fix suspended profiles", "https://support.google.com/business/answer/4569145"],
+    "appeal": ["Google: appeals", "https://support.google.com/business/answer/13597551"],
+    "rules": ["Google: profile guidelines", "https://support.google.com/business/answer/3038177"],
+    "areas": ["Google: service areas", "https://support.google.com/business/answer/9157481"],
+    "policies": ["Google: policy overview", "https://support.google.com/business/answer/13762416"],
+    "reviews": ["Google: review policy", "https://support.google.com/contributionpolicy/answer/7400114"],
+    "tool": ["Open the appeals tool", "https://support.google.com/business/?p=manage_appeals"],
+    "account": ["Open your account restrictions", "https://myaccount.google.com/restrictions"],
+    "second": ["Open the additional review form", "https://support.google.com/business/contact/local_appeals"]
+  },
+  "sections": [
+    { "id": "find", "title": "Find out what happened", "intro": "Do this before you change anything or send anything.",
+      "tasks": [
+        { "id": "save", "task": "Save Google's email and a screenshot of the notice", "done": "You have the exact words and the date." },
+        { "id": "account", "task": "Check whether your whole Google Account is restricted", "done": "The restrictions page shows nothing. If it shows one, appeal that first, because it suspends every profile you manage.", "source": "account" },
+        { "id": "reason", "task": "Read the reason in Google's appeals tool, without submitting yet", "done": "You wrote down the reason and the policy it links to.", "source": "tool" },
+        { "id": "new", "task": "Don't create a new profile for the same business", "done": "Everyone who helps with the profile knows this too.", "source": "fix" }
+      ] },
+    { "id": "correct", "title": "Fix the profile", "intro": "Google asks you to follow its guidelines before you appeal. If the profile is locked, write down what you will change and say so in the appeal.",
+      "tasks": [
+        { "id": "name", "task": "Use only your real business name", "done": "The name matches your sign and website, with no services, cities, slogans or phone numbers added.", "source": "rules" },
+        { "id": "pobox", "task": "Remove any P.O. box, remote mailbox or virtual office", "done": "The address is a place where your business really works.", "source": "rules" },
+        { "id": "sign", "for": ["storefront", "both"], "when": "if customers visit you", "task": "Check that your address has a permanent sign and staff", "done": "The sign shows your business name, and someone is there during your listed hours.", "source": "rules" },
+        { "id": "hide", "for": ["travel"], "when": "if customers never visit you", "task": "Remove your street address from public view", "done": "The profile shows service areas only.", "source": "areas" },
+        { "id": "area", "for": ["travel", "both"], "when": "if you travel to customers", "task": "Trim your service areas", "done": "There are 20 or fewer, all within about 2 hours' drive of your base.", "source": "areas" },
+        { "id": "phone", "task": "Check the phone number and website", "done": "Both belong to this business and don't redirect to another one.", "source": "rules" },
+        { "id": "twice", "task": "Look for a second profile for the same business", "done": "Only one profile exists for each real location.", "source": "rules" },
+        { "id": "reviews", "task": "Stop any reward for reviews", "done": "Nobody is offered money, discounts or gifts for a review.", "source": "reviews" }
+      ] },
+    { "id": "evidence", "title": "Gather your evidence", "intro": "Google lists the first four as examples and doesn't say how many you need. Collect the ones you have.", "tool": "match",
+      "tasks": [
+        { "id": "registration", "task": "Official business registration", "done": "You have a full, readable copy.", "source": "fix" },
+        { "id": "license", "task": "Business license", "done": "It is current and readable.", "source": "fix" },
+        { "id": "tax", "task": "Tax certificate", "done": "It shows the business name and address.", "source": "fix" },
+        { "id": "bill", "task": "Utility bill for the business", "done": "It is a recent electricity, water, phone, cable or internet bill.", "source": "fix" },
+        { "id": "photos", "task": "Photos of your sign, workplace or marked vehicle", "done": "Your business name is easy to read. This is our suggestion and isn't on Google's list." },
+        { "id": "match", "task": "Compare the name and address on every document with your profile", "done": "They match, or you can explain the difference. Use the checker below." },
+        { "id": "folder", "task": "Put every file in one folder with a clear name", "done": "You can find each one quickly, such as “business-license-2026.pdf”." }
+      ] },
+    { "id": "send", "title": "Send one appeal", "intro": "You can submit only once, so have everything ready first.", "tool": "note",
+      "tasks": [
+        { "id": "login", "task": "Sign in with the Google Account that manages the profile", "done": "The appeals tool shows the right business.", "source": "tool" },
+        { "id": "attach", "task": "Attach every file before you submit", "done": "You counted them against your folder.", "source": "fix" },
+        { "id": "bulk", "task": "More than 10 suspended profiles? Ask for bulk reinstatement", "done": "You chose Yes when asked and attached a spreadsheet of the Business Profile IDs. Tick this if it doesn't apply.", "source": "appeal" },
+        { "id": "explain", "task": "Explain what was wrong and what you changed", "done": "It is short, true and has no complaints in it. Use the note builder below." },
+        { "id": "copy", "task": "Save a copy of your text and the date you sent it", "done": "Both are in the same folder." }
+      ] },
+    { "id": "wait", "title": "Wait for the answer", "intro": "Google says decisions can take up to 5 business days.",
+      "tasks": [
+        { "id": "once", "task": "Don't send a second appeal while you wait", "done": "You are waiting for the first decision.", "source": "appeal" },
+        { "id": "status", "task": "Check the status in the appeals tool and watch your email", "done": "It says Approved or Not Approved.", "source": "tool" },
+        { "id": "back", "task": "If it is approved, check the whole profile", "done": "The name, address, hours, phone and reviews are right." }
+      ] },
+    { "id": "denied", "title": "If the appeal is denied", "intro": "Google may do one more review. It isn't guaranteed.",
+      "tasks": [
+        { "id": "again", "task": "Check the profile against the guidelines again", "done": "You found what the first appeal missed.", "source": "rules" },
+        { "id": "more", "task": "Find evidence you didn't send the first time", "done": "You have at least one new document." },
+        { "id": "review", "task": "Ask for an additional review", "done": "The form is sent with the new evidence.", "source": "second" }
+      ] }
+  ]
+}

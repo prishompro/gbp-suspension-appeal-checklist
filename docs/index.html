@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Business Profile Suspension Appeal Checklist</title>
+<meta name="description" content="Get a suspended Google Business Profile ready to appeal. Check what broke the rules, compare your documents with your profile and write a clear appeal note.">
+<link rel="canonical" href="https://prishompro.github.io/gbp-suspension-appeal-checklist/">
+<meta property="og:url" content="https://prishompro.github.io/gbp-suspension-appeal-checklist/">
+<meta property="og:title" content="Google Business Profile Suspension Appeal Checklist">
+<meta property="og:description" content="Get a suspended Google Business Profile ready to appeal. Check what broke the rules, compare your documents with your profile and write a clear appeal note.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Appeal a suspended Google Business Profile</h1>
+  <p>Google lets you submit the appeal only once. Use this list to fix the cause and get your evidence ready first.</p>
+</header>
+<div class="layout">
+<nav aria-label="Steps">
+  <ol>
+    <li><a href="#find">Find out what happened <span data-count="find"></span></a></li>
+    <li><a href="#correct">Fix the profile <span data-count="correct"></span></a></li>
+    <li><a href="#evidence">Gather your evidence <span data-count="evidence"></span></a></li>
+    <li><a href="#send">Send one appeal <span data-count="send"></span></a></li>
+    <li><a href="#wait">Wait for the answer <span data-count="wait"></span></a></li>
+    <li><a href="#denied">If the appeal is denied <span data-count="denied"></span></a></li>
+  </ol>
+  <div class="actions"><button id="print" type="button" class="link">Print</button> <button id="clear" type="button" class="link">Clear everything</button></div>
+  <p class="hint">Saved only in this browser.</p>
+  <p id="said" role="status"></p>
+</nav>
+<main>
+  <form id="kind">
+    <fieldset>
+      <legend>Where do you serve customers?</legend>
+      <label><input type="radio" name="kind" value="storefront"> At our address</label>
+      <label><input type="radio" name="kind" value="travel"> At their address</label>
+      <label><input type="radio" name="kind" value="both" checked> Both</label>
+    </fieldset>
+  </form>
+
+  <section id="find" data-stage>
+    <h2>1. Find out what happened</h2>
+    <p>Do this before you change anything or send anything.</p>
+    <ul class="tasks">
+      <li>
+        <input type="checkbox" id="find-save">
+        <div><label for="find-save">Save Google's email and a screenshot of the notice</label>
+        <p>You have the exact words and the date.</p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="find-account">
+        <div><label for="find-account">Check whether your whole Google Account is restricted</label>
+        <p>The restrictions page shows nothing. If it shows one, appeal that first, because it suspends every profile you manage. <a href="https://myaccount.google.com/restrictions">Open your account restrictions</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="find-reason">
+        <div><label for="find-reason">Read the reason in Google's appeals tool, without submitting yet</label>
+        <p>You wrote down the reason and the policy it links to. <a href="https://support.google.com/business/?p=manage_appeals">Open the appeals tool</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="find-new">
+        <div><label for="find-new">Don't create a new profile for the same business</label>
+        <p>Everyone who helps with the profile knows this too. <a href="https://support.google.com/business/answer/4569145">Google: fix suspended profiles</a></p></div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="correct" data-stage>
+    <h2>2. Fix the profile</h2>
+    <p>Google asks you to follow its guidelines before you appeal. If the profile is locked, write down what you will change and say so in the appeal.</p>
+    <ul class="tasks">
+      <li>
+        <input type="checkbox" id="correct-name">
+        <div><label for="correct-name">Use only your real business name</label>
+        <p>The name matches your sign and website, with no services, cities, slogans or phone numbers added. <a href="https://support.google.com/business/answer/3038177">Google: profile guidelines</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="correct-pobox">
+        <div><label for="correct-pobox">Remove any P.O. box, remote mailbox or virtual office</label>
+        <p>The address is a place where your business really works. <a href="https://support.google.com/business/answer/3038177">Google: profile guidelines</a></p></div>
+      </li>
+      <li data-for="storefront both">
+        <input type="checkbox" id="correct-sign">
+        <div><label for="correct-sign">Check that your address has a permanent sign and staff</label>
+        <p>The sign shows your business name, and someone is there during your listed hours. <a href="https://support.google.com/business/answer/3038177">Google: profile guidelines</a></p></div>
+      </li>
+      <li data-for="travel">
+        <input type="checkbox" id="correct-hide">
+        <div><label for="correct-hide">Remove your street address from public view</label>
+        <p>The profile shows service areas only. <a href="https://support.google.com/business/answer/9157481">Google: service areas</a></p></div>
+      </li>
+      <li data-for="travel both">
+        <input type="checkbox" id="correct-area">
+        <div><label for="correct-area">Trim your service areas</label>
+        <p>There are 20 or fewer, all within about 2 hours' drive of your base. <a href="https://support.google.com/business/answer/9157481">Google: service areas</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="correct-phone">
+        <div><label for="correct-phone">Check the phone number and website</label>
+        <p>Both belong to this business and don't redirect to another one. <a href="https://support.google.com/business/answer/3038177">Google: profile guidelines</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="correct-twice">
+        <div><label for="correct-twice">Look for a second profile for the same business</label>
+        <p>Only one profile exists for each real location. <a href="https://support.google.com/business/answer/3038177">Google: profile guidelines</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="correct-reviews">
+        <div><label for="correct-reviews">Stop any reward for reviews</label>
+        <p>Nobody is offered money, discounts or gifts for a review. <a href="https://support.google.com/contributionpolicy/answer/7400114">Google: review policy</a></p></div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="evidence" data-stage>
+    <h2>3. Gather your evidence</h2>
+    <p>Google lists the first four as examples and doesn't say how many you need. Collect the ones you have.</p>
+    <ul class="tasks">
+      <li>
+        <input type="checkbox" id="evidence-registration">
+        <div><label for="evidence-registration">Official business registration</label>
+        <p>You have a full, readable copy. <a href="https://support.google.com/business/answer/4569145">Google: fix suspended profiles</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="evidence-license">
+        <div><label for="evidence-license">Business license</label>
+        <p>It is current and readable. <a href="https://support.google.com/business/answer/4569145">Google: fix suspended profiles</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="evidence-tax">
+        <div><label for="evidence-tax">Tax certificate</label>
+        <p>It shows the business name and address. <a href="https://support.google.com/business/answer/4569145">Google: fix suspended profiles</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="evidence-bill">
+        <div><label for="evidence-bill">Utility bill for the business</label>
+        <p>It is a recent electricity, water, phone, cable or internet bill. <a href="https://support.google.com/business/answer/4569145">Google: fix suspended profiles</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="evidence-photos">
+        <div><label for="evidence-photos">Photos of your sign, workplace or marked vehicle</label>
+        <p>Your business name is easy to read. This is our suggestion and isn't on Google's list.</p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="evidence-match">
+        <div><label for="evidence-match">Compare the name and address on every document with your profile</label>
+        <p>They match, or you can explain the difference. Use the checker below.</p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="evidence-folder">
+        <div><label for="evidence-folder">Put every file in one folder with a clear name</label>
+        <p>You can find each one quickly, such as “business-license-2026.pdf”.</p></div>
+      </li>
+    </ul>
+    <div class="tool">
+      <h3>Document checker</h3>
+      <p>Type what your profile says, then what each document says. It points out any words that differ.</p>
+      <div class="two">
+        <div class="field">
+          <label for="p-name">Name on your profile</label>
+          <input id="p-name" type="text" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="p-address">Address on your profile</label>
+          <p class="hint" id="p-address-hint">If it is hidden, use the one you gave Google.</p>
+          <input id="p-address" type="text" autocomplete="off" aria-describedby="p-address-hint">
+        </div>
+      </div>
+      <form id="add" autocomplete="off">
+        <div class="field">
+          <label for="d-type">Document</label>
+          <select id="d-type"><option>Business registration</option><option>Business license</option><option>Tax certificate</option><option>Electricity bill</option><option>Water bill</option><option>Phone bill</option><option>Cable or internet bill</option><option>Other document</option></select>
+        </div>
+        <div class="two">
+        <div class="field">
+          <label for="d-name">Name printed on it</label>
+          <input id="d-name" type="text" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="d-address">Address printed on it</label>
+          <input id="d-address" type="text" autocomplete="off">
+        </div>
+        </div>
+        <p id="d-error" class="error" role="alert"></p>
+        <button type="submit">Check document</button> <span id="d-added" role="status"></span>
+      </form>
+      <ul id="docs"></ul>
+    </div>
+  </section>
+
+  <section id="send" data-stage>
+    <h2>4. Send one appeal</h2>
+    <p>You can submit only once, so have everything ready first.</p>
+    <ul class="tasks">
+      <li>
+        <input type="checkbox" id="send-login">
+        <div><label for="send-login">Sign in with the Google Account that manages the profile</label>
+        <p>The appeals tool shows the right business. <a href="https://support.google.com/business/?p=manage_appeals">Open the appeals tool</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="send-attach">
+        <div><label for="send-attach">Attach every file before you submit</label>
+        <p>You counted them against your folder. <a href="https://support.google.com/business/answer/4569145">Google: fix suspended profiles</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="send-bulk">
+        <div><label for="send-bulk">More than 10 suspended profiles? Ask for bulk reinstatement</label>
+        <p>You chose Yes when asked and attached a spreadsheet of the Business Profile IDs. Tick this if it doesn't apply. <a href="https://support.google.com/business/answer/13597551">Google: appeals</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="send-explain">
+        <div><label for="send-explain">Explain what was wrong and what you changed</label>
+        <p>It is short, true and has no complaints in it. Use the note builder below.</p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="send-copy">
+        <div><label for="send-copy">Save a copy of your text and the date you sent it</label>
+        <p>Both are in the same folder.</p></div>
+      </li>
+    </ul>
+    <div class="tool">
+      <h3>Appeal note builder</h3>
+      <p>Write only what is true. Your business details and documents come from the checker above.</p>
+        <div class="field">
+          <label for="n-about">What the business does and since when</label>
+          <p class="hint" id="n-about-hint">Example: We have repaired furnaces in Olathe since 2014.</p>
+          <textarea id="n-about" rows="2" aria-describedby="n-about-hint"></textarea>
+        </div>
+        <div class="field">
+          <label for="n-wrong">What was wrong</label>
+          <p class="hint" id="n-wrong-hint">Example: Our name included “24 Hour Repair”, which is not on our sign.</p>
+          <textarea id="n-wrong" rows="2" aria-describedby="n-wrong-hint"></textarea>
+        </div>
+        <div class="field">
+          <label for="n-changed">What you changed</label>
+          <p class="hint" id="n-changed-hint">Example: On June 3 we changed the name to match our sign.</p>
+          <textarea id="n-changed" rows="2" aria-describedby="n-changed-hint"></textarea>
+        </div>
+      <div class="field"><label for="note">Your note</label><textarea id="note" rows="11" readonly></textarea></div>
+      <button id="copy" type="button">Copy note</button> <span id="copied" role="status"></span>
+    </div>
+  </section>
+
+  <section id="wait" data-stage>
+    <h2>5. Wait for the answer</h2>
+    <p>Google says decisions can take up to 5 business days.</p>
+    <ul class="tasks">
+      <li>
+        <input type="checkbox" id="wait-once">
+        <div><label for="wait-once">Don't send a second appeal while you wait</label>
+        <p>You are waiting for the first decision. <a href="https://support.google.com/business/answer/13597551">Google: appeals</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="wait-status">
+        <div><label for="wait-status">Check the status in the appeals tool and watch your email</label>
+        <p>It says Approved or Not Approved. <a href="https://support.google.com/business/?p=manage_appeals">Open the appeals tool</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="wait-back">
+        <div><label for="wait-back">If it is approved, check the whole profile</label>
+        <p>The name, address, hours, phone and reviews are right.</p></div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="denied" data-stage>
+    <h2>6. If the appeal is denied</h2>
+    <p>Google may do one more review. It isn't guaranteed.</p>
+    <ul class="tasks">
+      <li>
+        <input type="checkbox" id="denied-again">
+        <div><label for="denied-again">Check the profile against the guidelines again</label>
+        <p>You found what the first appeal missed. <a href="https://support.google.com/business/answer/3038177">Google: profile guidelines</a></p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="denied-more">
+        <div><label for="denied-more">Find evidence you didn't send the first time</label>
+        <p>You have at least one new document.</p></div>
+      </li>
+      <li>
+        <input type="checkbox" id="denied-review">
+        <div><label for="denied-review">Ask for an additional review</label>
+        <p>The form is sent with the new evidence. <a href="https://support.google.com/business/contact/local_appeals">Open the additional review form</a></p></div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="notes">
+    <h2>Good to know</h2>
+    <p>Nobody can promise that a profile will come back, and no checklist can. This one follows Google's help pages as they read on December 27, 2026. If Google's page says something different today, follow Google.</p>
+    <p>For what each notice means, see the <a href="https://kansascityseopros.com/learn/google-business-profile/suspension-appeal/">appeal steps</a> explained by Kansas City SEO Pros. You can also <a href="https://github.com/prishompro/gbp-suspension-appeal-checklist">copy this checklist on GitHub</a>. It is free to reuse under the MIT license.</p>
+  </section>
+  <footer><p>Made by Kansas City SEO Pros, which sells SEO services. Not affiliated with Google.</p></footer>
+</main>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

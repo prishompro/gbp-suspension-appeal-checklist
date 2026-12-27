@@ -1,0 +1,1 @@
+{ "name": "gbp-suspension-appeal-checklist", "version": "1.0.0", "private": true, "license": "MIT", "type": "module", "scripts": { "build": "node build.mjs", "test": "node --test" } }
